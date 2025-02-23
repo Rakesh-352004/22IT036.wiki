@@ -46,12 +46,15 @@
 
 ![image](https://github.com/user-attachments/assets/2b4d9b66-78ba-4865-81bd-fcdc3a2caada)
 
-10 To see the log of the repo
+**10 To see the log of the repo**
 
 `git log`
 
 ![image](https://github.com/user-attachments/assets/e67896a6-ebc5-4cfd-ba11-b66b4b089928)
 
-11 push the file from git to github
+**11 push the file from git to github**
+
+![image](https://github.com/user-attachments/assets/22be3c7b-2ce2-4466-bf34-f989830712c4)
+
 
 
