@@ -51,3 +51,7 @@
 `git log`
 
 ![image](https://github.com/user-attachments/assets/e67896a6-ebc5-4cfd-ba11-b66b4b089928)
+
+11 push the file from git to github
+
+
