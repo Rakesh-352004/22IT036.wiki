@@ -54,6 +54,10 @@
 
 **11 push the file from git to github**
 
+`git remote add origin https://github.com/Rakesh-352004/22IT036.git`
+
+`git push -u origin main`
+
 ![image](https://github.com/user-attachments/assets/22be3c7b-2ce2-4466-bf34-f989830712c4)
 
 
