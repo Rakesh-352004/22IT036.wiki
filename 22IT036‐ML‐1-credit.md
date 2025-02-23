@@ -46,5 +46,8 @@
 
 ![image](https://github.com/user-attachments/assets/2b4d9b66-78ba-4865-81bd-fcdc3a2caada)
 
+10 To see the log of the repo
 
+`git log`
 
+![image](https://github.com/user-attachments/assets/e67896a6-ebc5-4cfd-ba11-b66b4b089928)
