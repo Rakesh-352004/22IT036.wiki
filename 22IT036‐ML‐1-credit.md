@@ -26,6 +26,12 @@
 
 ![image](https://github.com/user-attachments/assets/27be7b69-cd45-4c16-b8a6-e830794961de)
 
+7 Add the file:
+
+`git add .\22IT036.txt`
+
+![image](https://github.com/user-attachments/assets/b03aea9b-0fb1-4cd4-8b57-c56d8075ecd6)
+
 
 
 
