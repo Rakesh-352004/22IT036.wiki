@@ -14,3 +14,8 @@
 
 ![image](https://github.com/user-attachments/assets/9b388940-fa85-49c0-b1eb-f515e65c9ee6)
 
+**5 Convert to git repository:**
+
+![image](https://github.com/user-attachments/assets/3efec528-f5df-45cb-9265-cfedccae1780)
+
+
