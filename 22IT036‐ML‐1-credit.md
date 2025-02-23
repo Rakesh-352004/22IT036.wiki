@@ -1,16 +1,16 @@
-1 Install git:
+**1 **Install git:****
 
 `git --version`
 
 ![image](https://github.com/user-attachments/assets/2ae6a983-01ca-417f-bba3-de4bef6d58a1)
 
-2 Install Docker Desktop
+**2 Install Docker Desktop**
 
-3 Create github account and repository:
+**3 Create github account and repository:**
 
 ![image](https://github.com/user-attachments/assets/bd47e9b1-11b5-4ef8-ae00-cfff7ea3eaf9)
 
-4 Create Docker account:
+**4 Create Docker account:**
 
 ![image](https://github.com/user-attachments/assets/9b388940-fa85-49c0-b1eb-f515e65c9ee6)
 
