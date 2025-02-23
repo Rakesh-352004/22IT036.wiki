@@ -18,4 +18,12 @@
 
 ![image](https://github.com/user-attachments/assets/3efec528-f5df-45cb-9265-cfedccae1780)
 
+6 Create text file in the 22IT036 directory with the name 22IT036 which contains Name, Reg.no, Department.
+
+![image](https://github.com/user-attachments/assets/904e5b86-0d99-4b48-a822-307f1e133412)
+
+![image](https://github.com/user-attachments/assets/27be7b69-cd45-4c16-b8a6-e830794961de)
+
+
+
 
