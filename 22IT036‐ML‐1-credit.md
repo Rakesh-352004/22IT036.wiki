@@ -32,6 +32,13 @@
 
 ![image](https://github.com/user-attachments/assets/b03aea9b-0fb1-4cd4-8b57-c56d8075ecd6)
 
+8 Configure git username and email:
+
+`git config --global user.name"your username"`
+
+`git config --global user.email"your email"`
+
+![image](https://github.com/user-attachments/assets/430b8a14-3056-4ab1-85ae-5579e5abe0b6)
 
 
 
