@@ -16,6 +16,8 @@
 
 **5 Convert to git repository:**
 
+`git init`
+
 ![image](https://github.com/user-attachments/assets/3efec528-f5df-45cb-9265-cfedccae1780)
 
 6 Create text file in the 22IT036 directory with the name 22IT036 which contains Name, Reg.no, Department.
