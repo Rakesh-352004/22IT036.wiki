@@ -26,19 +26,25 @@
 
 ![image](https://github.com/user-attachments/assets/27be7b69-cd45-4c16-b8a6-e830794961de)
 
-7 Add the file:
+**7 Add the file:**
 
 `git add .\22IT036.txt`
 
 ![image](https://github.com/user-attachments/assets/b03aea9b-0fb1-4cd4-8b57-c56d8075ecd6)
 
-8 Configure git username and email:
+**8 Configure git username and email:**
 
 `git config --global user.name"your username"`
 
 `git config --global user.email"your email"`
 
 ![image](https://github.com/user-attachments/assets/430b8a14-3056-4ab1-85ae-5579e5abe0b6)
+
+**9 Commit the file with following message 'Added 22IT036.txt'**
+
+`git commit -m "Added 22IT036.txt"`
+
+![image](https://github.com/user-attachments/assets/2b4d9b66-78ba-4865-81bd-fcdc3a2caada)
 
 
 
