@@ -7,3 +7,14 @@
 `docker version`
 
 ![image](https://github.com/user-attachments/assets/af85a380-c5c9-4e63-8501-6879b9c7caf1)
+
+3) check docker image is available 
+
+`docker images`
+
+![image](https://github.com/user-attachments/assets/2bfd559a-df5f-4d51-a4e4-4ee3a30d746d)
+
+4) pull docker image :
+
+`docker pull ngnix`
+
