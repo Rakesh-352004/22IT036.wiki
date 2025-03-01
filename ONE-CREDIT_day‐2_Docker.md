@@ -36,4 +36,11 @@
 
 ![image](https://github.com/user-attachments/assets/38c84fa7-7c7c-4c60-af02-d62a9a912e08)
 
+8) To list all the container 
+
+`docker ps`, `docker ps -a`
+
+![image](https://github.com/user-attachments/assets/bdc9710e-6fce-41ad-b847-ac3fa5220807)
+
+
 
