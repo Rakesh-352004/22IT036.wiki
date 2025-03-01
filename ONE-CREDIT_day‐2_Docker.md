@@ -74,6 +74,11 @@
 
 ![image](https://github.com/user-attachments/assets/5fac9408-fad0-4bb5-8a29-450ea6946bc4)
 
+16) Create a python file with the name helloworld.py
+
+![image](https://github.com/user-attachments/assets/520be045-df4c-480a-b713-6229c36ae71b)
+
+
 
 
 
