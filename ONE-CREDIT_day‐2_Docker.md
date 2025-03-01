@@ -70,6 +70,11 @@
 
 ![image](https://github.com/user-attachments/assets/5a494a13-8b25-4011-a6a9-9b414cf2fc10)
 
+15) use "docker login" for login and "docker logout" for logout
+
+![image](https://github.com/user-attachments/assets/5fac9408-fad0-4bb5-8a29-450ea6946bc4)
+
+
 
 
 
