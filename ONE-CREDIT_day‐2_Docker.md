@@ -30,3 +30,10 @@
 
 ![image](https://github.com/user-attachments/assets/07073059-fb21-4351-a85c-35abe3e50b58)
 
+7) Run the docker image 
+
+`docker run hello-world`
+
+![image](https://github.com/user-attachments/assets/38c84fa7-7c7c-4c60-af02-d62a9a912e08)
+
+
