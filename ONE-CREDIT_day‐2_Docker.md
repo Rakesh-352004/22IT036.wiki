@@ -78,6 +78,15 @@
 
 ![image](https://github.com/user-attachments/assets/520be045-df4c-480a-b713-6229c36ae71b)
 
+17) Run the python code 
+
+![image](https://github.com/user-attachments/assets/5ce2a60e-dc34-47ad-961e-7b7a42a075eb)
+
+18) Add "/getdetails" in the url
+
+![image](https://github.com/user-attachments/assets/c36e3957-c848-4308-a695-e23140b6ef53)
+
+
 
 
 
