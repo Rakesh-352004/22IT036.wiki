@@ -20,3 +20,7 @@
 
 ![image](https://github.com/user-attachments/assets/a4963384-ebb5-4a07-83c5-1e4bd4c87d1a)
 
+5) pull hello-world docker image :
+
+![image](https://github.com/user-attachments/assets/5df723f9-9be1-429a-82e0-02c4159040b8)
+
