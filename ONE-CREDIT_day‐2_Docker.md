@@ -42,5 +42,8 @@
 
 ![image](https://github.com/user-attachments/assets/bdc9710e-6fce-41ad-b847-ac3fa5220807)
 
+9) To delete container id :
+
+`docker rm <cont_id>`
 
 
