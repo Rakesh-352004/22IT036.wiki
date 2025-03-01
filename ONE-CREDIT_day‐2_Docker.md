@@ -18,3 +18,5 @@
 
 `docker pull ngnix`
 
+![image](https://github.com/user-attachments/assets/a4963384-ebb5-4a07-83c5-1e4bd4c87d1a)
+
