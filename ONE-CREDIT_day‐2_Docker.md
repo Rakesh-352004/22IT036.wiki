@@ -60,5 +60,16 @@
 
 ![image](https://github.com/user-attachments/assets/98e66733-f377-4deb-a890-aa8793baf309)
 
+13) Open in browser
+
+`docker run -d -p 36:80 docker/getting-started`
+
+![image](https://github.com/user-attachments/assets/ef6f8133-eaa6-429f-805a-4d4ea799aeae)
+
+14) Open browser and type localhost:36
+
+![image](https://github.com/user-attachments/assets/5a494a13-8b25-4011-a6a9-9b414cf2fc10)
+
+
 
 
