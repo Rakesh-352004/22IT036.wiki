@@ -46,4 +46,19 @@
 
 `docker rm <cont_id>`
 
+10) create docker image 
+
+![image](https://github.com/user-attachments/assets/d96cbffa-4474-45f0-aac9-515354537649)
+
+11) Run the container 
+
+![image](https://github.com/user-attachments/assets/8b9273e4-f88e-4b15-8243-770250cefe53)
+
+12) Run in background 
+
+`docker run -d docker/getting started`
+
+![image](https://github.com/user-attachments/assets/98e66733-f377-4deb-a890-aa8793baf309)
+
+
 
