@@ -12,4 +12,9 @@
 
 ![image](https://github.com/user-attachments/assets/1b9d9cd6-e34e-4894-aee7-4a5965ae8331)
 
+4) The action tab shows like this
+
+![image](https://github.com/user-attachments/assets/40f6e1f1-3ee6-4ef8-b9b9-73b1d40b6cbe)
+
+
 
