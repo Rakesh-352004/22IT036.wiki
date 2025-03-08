@@ -7,3 +7,6 @@
 2) create a hello-world.yml file add coding and click commit changes and the action tab shows like this
 
 ![image](https://github.com/user-attachments/assets/cd424822-4935-48ca-9d2c-5de53a3ccc9c)
+
+3) create a new pipeline with the name docker-pipeline-rakesh add the codes and click commit changes 
+
