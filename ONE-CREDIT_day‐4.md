@@ -10,3 +10,6 @@
 
 3) create a new pipeline with the name docker-pipeline-rakesh add the codes and click commit changes 
 
+![image](https://github.com/user-attachments/assets/1b9d9cd6-e34e-4894-aee7-4a5965ae8331)
+
+
